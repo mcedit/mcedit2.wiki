@@ -1,6 +1,6 @@
 # Reporting Issues
 
-## MCEdit 2 is currently in pre-alpha. ONLY report issues where MCEdit does not start at all.
+## MCEdit 2 is currently in alpha. ONLY report issues where MCEdit does not start at all.
 
 ### If you do not read these guidelines your issue will be closed without comment.
 
