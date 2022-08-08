@@ -1,0 +1,1 @@
+Site takes visitors looking for 'Report an Issue' to a wiki with information on expectations for new issues...but the 'create new issue' takes you to the list of pull requests. Issues appear to be disabled, but the repository isn't marked as archived. 
